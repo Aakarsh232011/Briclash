@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Briclash</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <h1>🧱 BRICLASH</h1>
+
+    <div id="menuScreen" class="screen active">
+      <p class="menu-text">Select a difficulty and a level to begin. Only unlocked levels are clickable.</p>
+
+      <div class="menu-controls">
+        <div class="selector-row">
+          <label for="difficultySelect">Difficulty</label>
+          <select id="difficultySelect">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="level-grid" id="levelGrid"></div>
+      <p class="menu-note">Complete a level to unlock the next one. After victory, the game returns to this screen.</p>
+    </div>
+
+    <div id="gameScreen" class="screen hidden">
+      <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+      <div class="info">
+        <p id="stageInfo">Difficulty: Easy · Level 1</p>
+        <p id="gameStatus">⬅ Move with Arrow Keys ➡</p>
+        <div class="button-row">
+          <button id="pauseButton">Pause</button>
+          <button id="quitButton">Quit</button>
+          <button id="soundButton">Sound On</button>
+          <button id="restartButton">Restart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
